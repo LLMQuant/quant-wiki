@@ -290,6 +290,7 @@
 - [market-prices](https://github.com/maread99/market_prices) - 利用 [exchange-calendars](https://github.com/gerrymanoim/exchange_calendars) 的信息生成有意义的 OHLCV 数据集。
 - [tardis-python](https://github.com/tardis-dev/tardis-python) - Tardis.dev 高频加密货币市场数据的 Python 封装。
 - [lake-api](https://github.com/crypto-lake/lake-api) - Crypto Lake 高频加密货币市场数据的 Python 封装。
+- [Hydromancer Reservoir](https://hydromancer.xyz/hyperliquid-historical-data) - Hyperliquid 链上永续合约、现货及 HIP-3 历史 S3 Parquet 数据归档（成交、1 秒 K 线、清算与 L2/L4 订单簿）及实时 API。
 - [tessa](https://github.com/ymyke/tessa) - 用于快速获取金融资产价格（基于 yfinance 和 pycoingecko）并包含搜索和 Symbol 类。
 - [pandaSDMX](https://github.com/dr-leo/pandaSDMX) - 实现 SDMX 2.1（ISO 17369:2013）的 Python 库，用于统计数据和元数据交换，广泛用于国家统计局、央行和国际组织。
 - [cif](https://github.com/LenkaV/CIF) - Python 包，包含若干综合指标（composite indicators），可整合多个经济指标之间的多维关系。
