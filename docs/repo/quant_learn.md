@@ -408,6 +408,7 @@
 |---------|
 | [AAA Quants, Tom Starke Blog](http://aaaquants.com/category/blog/) |
 | [AI & Systematic Trading](https://blog.paperswithbacktest.com/) |
+| [AI 量化导航 (AI Quant Nav) — 开源量化工具对比与实战教程](https://aiquantnav.com/guides) |
 | [Blackarbs blog](http://www.blackarbs.com/blog/) |
 | [Hardikp, Hardik Patel blog](https://www.hardikp.com/) |
 | [Max Dama on Automated Trading](https://bit.ly/3wVZbh9) |
